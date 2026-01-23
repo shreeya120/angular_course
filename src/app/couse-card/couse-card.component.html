@@ -1,13 +1,17 @@
-<p>couse-card works!</p>
-<div class="top-menu">
-    <img class="logo" src="https://angular.io/assets/images/logos/angular/angular.png" alt="Angular Logo"> 
-</div>
-
-<div class="courses">
-    <div class="course-card">
-        <div class="course-title">Title</div>
-        <img class="course-image" src="https://angular.io/assets/images/logos/angular/angular.png" alt="Course Image" width="300">
-        <div class="course-details">
-        <div class="course-description">Here, we are practicing our angular skills</div>
+<div class="course-card">
+  <div class="course-title">{{course.description}}</div>
+  <img
+    class="course-image"
+    [src]="course.iconUrl"
+    alt="Course Image"
+    width="300"
+  />
+  <div class="course-details">
+    <div class="course-description">
+      {{course.longDescription}}
     </div>
+  </div>
+
+  <button (click)="onCourseView()">View Course</button>
+
 </div>

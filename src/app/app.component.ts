@@ -1,4 +1,6 @@
 import { Component } from '@angular/core';
+import { COURSES } from '../db-data';
+import { Courses } from './model/course';
 
 @Component({
   selector: 'app-root',
@@ -6,15 +8,21 @@ import { Component } from '@angular/core';
   styleUrl: './app.component.css',
 })
 export class AppComponent {
-  title = 'angular_course';
+ 
+ coreCourse = COURSES[0];
 
-  data = { name: 'Shreeya', age: 24, city: 'Pune' };
+ rsjsCourse = COURSES[1];
 
-  OnlogoClick() {
-    alert('Logo clicked!');
-  }
+ ngrxCourse = COURSES[2];
 
-  onKeyUp(newName: string) {
-    this.data.name = newName;
-  }
+ onCardClicked(){
+  console.log("Card clicked");
+ }
+
+ //this is not a stander brower event so we have to create a custom event in the child component and listen to that event in the parent component
+ onCourseSelected(course:Courses){
+  console.log("Card clicked this is the custom Event ", course);
+ }
+
+
 }

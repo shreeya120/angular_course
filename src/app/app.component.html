@@ -1,37 +1,29 @@
-<!-- Example 1 -->
-<h1>Hello, {{ title }}</h1>
-<h1>Hello, {{ data.name }}</h1> <!-- Accessing object property from component, an example of data binding -->
-<p>Congratulations! Your app is running. 🎉</p>
+<div class="top-menu">
+  <img
+    class="logo"
+    src="https://angular.io/assets/images/logos/angular/angular.png"
+    alt="Angular Logo"
+  />
+</div>
 
+<!-- <h1>{{rsjsCourse.description}}</h1> -->
 
-<!-- Example 2 -->
-<input class="demo" value="Text"> <!-- Static value -->
-<br><br>
-<!-- Angular template syntax -->
-<input class="demo" [value]="title"> <!-- Dynamic value from component -->
-<br><br>
-<input class="demo" [value]="data.name"> <!--  data from component -->
-<br><br>
+<!-- standard event -->
+<div class="courses">
+  <app-couse-card
+    [course]="coreCourse"
+    (click)="onCardClicked()"
+  ></app-couse-card>
+  <br />
 
-<!-- self example -->
-<button class="demo" (click)="title = 'Welcome to Angular!'">Click Me</button>
-<br><br>
+  <!-- Custom Event -->
+  <app-couse-card
+    [course]="rsjsCourse"
+    (courseSelected)="onCourseSelected($event)"
+  ></app-couse-card>
+  <br />
 
-
-<!-- Example 3 -->
-<img (click)="OnlogoClick()" src="https://angular.io/assets/images/logos/angular/angular.png" alt="Angular Logo"> <!-- static image -->
-
-<!-- Example 4 -->
-<!--
-    Template reference
-      Here, we are using a template reference variable (#nameInput) to access the input element's value
-      when the keyup event is triggered. The onKeyUp method is called with the current value of the input field.
-
-
-      It will automatically update the input field with data.name as its initial value.
--->
-<input class="demo" (keyup)="onKeyUp(nameInput.value)" [value]="data.name" #nameInput>
-<br><br>
-
-<!-- Example 5 -->
- 
+  <!-- Normal card with buttom click -->
+  <app-couse-card [course]="ngrxCourse"></app-couse-card>
+  
+</div>
