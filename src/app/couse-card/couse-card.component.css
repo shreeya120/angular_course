@@ -1,0 +1,62 @@
+/* Card container */
+.course-card {
+  width: 400px;
+  background: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #9e9fa0;
+  overflow: hidden;
+  /* box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease; */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+  Roboto, sans-serif;
+}
+
+/* Hover effect
+.course-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.12);
+} */
+
+/* Title */
+.course-title {
+  padding: 16px 18px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #222;
+  text-align: center;
+  background: #f8f9fb;
+  border-bottom: 1px solid #eee;
+}
+
+/* Image */
+.course-image {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  background: #fafafa;
+  padding: 1px;
+}
+
+/* Details section */
+.course-details {
+  padding: 16px 18px;
+}
+
+/* Description */
+.course-description {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+  text-align: center;
+}
+
+button{
+  margin: 10px 150px;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
